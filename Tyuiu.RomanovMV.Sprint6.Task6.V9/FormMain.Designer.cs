@@ -105,7 +105,6 @@
             textBoxOut_RMV.ScrollBars = ScrollBars.Vertical;
             textBoxOut_RMV.Size = new Size(403, 369);
             textBoxOut_RMV.TabIndex = 1;
-            textBoxOut_RMV.TextChanged += textBox2_TextChanged;
             // 
             // groupBoxInput_RMV
             // 
@@ -142,7 +141,6 @@
             buttonOpenFile_RMV.Size = new Size(79, 76);
             buttonOpenFile_RMV.TabIndex = 19;
             buttonOpenFile_RMV.UseVisualStyleBackColor = false;
-            buttonOpenFile_RMV.Click += textBox2_TextChanged;
             // 
             // FormMain
             // 

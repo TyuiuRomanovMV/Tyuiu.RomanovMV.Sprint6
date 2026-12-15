@@ -37,7 +37,7 @@ namespace Tyuiu.RomanovMV.Sprint6.Task6.V9
             buttonHelp_RMV.Click += buttonHelp_RMV_Click;
         }
 
-        private void buttonOpenFile_RMV_Click(object sender, EventArgs e)
+        private void buttonOpenFile_RMV_Click(object? sender, EventArgs e)
         {
             if (openFileDialogTask6_RMV.ShowDialog(this) == DialogResult.OK)
             {
@@ -57,7 +57,7 @@ namespace Tyuiu.RomanovMV.Sprint6.Task6.V9
             }
         }
 
-        private void buttonCalculateResult_RMV_Click(object sender, EventArgs e)
+        private void buttonCalculateResult_RMV_Click(object? sender, EventArgs e)
         {
             if (string.IsNullOrWhiteSpace(selectedFilePath))
             {
@@ -81,7 +81,7 @@ namespace Tyuiu.RomanovMV.Sprint6.Task6.V9
             }
         }
 
-        private void buttonHelp_RMV_Click(object sender, EventArgs e)
+        private void buttonHelp_RMV_Click(object? sender, EventArgs e)
         {
             Form helpForm = new Form();
 
@@ -121,7 +121,7 @@ namespace Tyuiu.RomanovMV.Sprint6.Task6.V9
                 "Разработчик: Романов Максим Викторович, группа ИИПБ-26-1.\r\n\r\n" +
                 "Программа создана в рамках изучения языка C#.\r\n\r\n" +
                 "Организация: Тюменский индустриальный университет, " +
-                "Высшая школа цифровых технологий (2023).\r\n\r\n" +
+                "Высшая школа цифровых технологий (2026).\r\n\r\n" +
                 "Внутреннее имя сборки: " +
                 "Tyuiu.RomanovMV.Sprint6.Task6.V9.";
             info.Font = new Font("Microsoft Sans Serif", 10);
@@ -133,13 +133,6 @@ namespace Tyuiu.RomanovMV.Sprint6.Task6.V9
 
             picture.Image?.Dispose();
             helpForm.Dispose();
-
-
-            
-        }
-        private void textBox2_TextChanged(object sender, EventArgs e)
-        {
-
         }
     }
 }

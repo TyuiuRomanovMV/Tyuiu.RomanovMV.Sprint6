@@ -66,7 +66,7 @@ namespace Tyuiu.RomanovMV.Sprint6.Task5.V7
             chartFunction_RMV.Titles.Add("Числа больше 5");
         }
 
-        private void buttonOpenFile_RMV_Click(object sender, EventArgs e)
+        private void buttonOpenFile_RMV_Click(object? sender, EventArgs e)
         {
             if (!File.Exists(InputFilePath))
             {
@@ -89,7 +89,7 @@ namespace Tyuiu.RomanovMV.Sprint6.Task5.V7
             }
         }
 
-        private void buttonCalculateResult_RMV_Click(object sender, EventArgs e)
+        private void buttonCalculateResult_RMV_Click(object? sender, EventArgs e)
         {
             if (!File.Exists(InputFilePath))
             {
@@ -121,9 +121,9 @@ namespace Tyuiu.RomanovMV.Sprint6.Task5.V7
             }
         }
 
-        private void buttonHelp_RMV_Click(object sender, EventArgs e)
+        private void buttonHelp_RMV_Click(object? sender, EventArgs e)
         {
-            MessageBox.Show("Таск 5 выполнил студент группы ИИПБ-26-1 Романов Максим Викторович", "Справочная информация", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show("Таск 6 выполнил студент группы ИИПБ-26-1 Романов Максим Викторович", "Справочная информация", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
     }
 }
